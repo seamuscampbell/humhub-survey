@@ -1,0 +1,157 @@
+.survey-question {
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+.survey-question:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+}
+
+.survey-question .survey-question-options {
+    margin-top: 12px;
+}
+
+.survey-result-question {
+    margin-bottom: 28px;
+}
+
+.survey-result-question h4 {
+    margin-top: 0;
+    margin-bottom: 14px;
+}
+
+.survey-result-option {
+    margin-bottom: 12px;
+}
+
+.survey-result-option .progress {
+    margin-bottom: 0;
+    margin-top: 4px;
+    height: 10px;
+}
+
+/* Buttons are styled here so the module looks the same on every HumHub theme. */
+.survey-btn {
+    display: inline-block;
+    padding: 7px 14px;
+    border: 1px solid #d5d9de;
+    border-radius: 4px;
+    background: #ffffff;
+    color: #2d3748;
+    font-size: 13px;
+    line-height: 1.4;
+    text-decoration: none;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+.survey-btn:hover,
+.survey-btn:focus {
+    background: #f3f5f7;
+    color: #2d3748;
+    text-decoration: none;
+}
+
+.survey-btn-primary {
+    border-color: #1e88e5;
+    background: #1e88e5;
+    color: #ffffff;
+}
+
+.survey-btn-primary:hover,
+.survey-btn-primary:focus {
+    border-color: #1773c4;
+    background: #1773c4;
+    color: #ffffff;
+}
+
+.survey-btn-danger {
+    border-color: #e2a8a8;
+    color: #c53030;
+}
+
+.survey-btn-danger:hover,
+.survey-btn-danger:focus {
+    background: #fdf3f3;
+    color: #9b2c2c;
+}
+
+.survey-btn-sm {
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.survey-btn-right {
+    float: right;
+}
+
+.survey-text-right {
+    text-align: right;
+}
+
+.survey-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.survey-inline-form {
+    display: inline-block;
+    margin: 0;
+}
+
+.survey-answer-form {
+    margin-bottom: 16px;
+}
+
+/* Card layout is defined here so the pages look right on any HumHub theme. */
+.survey-index,
+.survey-view,
+.survey-results {
+    border: 1px solid #e3e6ea;
+    border-radius: 6px;
+    background: #ffffff;
+    margin-bottom: 20px;
+}
+
+.survey-index .panel-heading,
+.survey-view .panel-heading,
+.survey-results .panel-heading {
+    padding: 12px 16px;
+    border-bottom: 1px solid #eceff2;
+    background: #fafbfc;
+    border-radius: 6px 6px 0 0;
+}
+
+.survey-index .panel-body,
+.survey-view .panel-body,
+.survey-results .panel-body {
+    padding: 16px;
+}
+
+.survey-index .panel-footer,
+.survey-view .panel-footer,
+.survey-results .panel-footer {
+    padding: 12px 16px;
+    border-top: 1px solid #eceff2;
+    background: #fafbfc;
+    border-radius: 0 0 6px 6px;
+}
+
+.survey-index .list-group {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.survey-index .list-group-item {
+    padding: 12px 16px;
+    border-bottom: 1px solid #eceff2;
+}
+
+.survey-index .list-group-item:last-child {
+    border-bottom: none;
+}

@@ -1,0 +1,16 @@
+{
+    "id": "survey",
+    "name": "Surveys",
+    "description": "Independent clean-room survey module for HumHub spaces. No copyright infringement against CUZY is intended.",
+    "keywords": ["survey", "poll", "questionnaire", "form"],
+    "version": "1.0.0",
+    "humhub": {
+        "minVersion": "1.15"
+    },
+    "license": "CC-BY-SA-4.0",
+    "authors": [
+        {
+            "name": "Seamus Campbell"
+        }
+    ]
+}
